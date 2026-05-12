@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Financial Operations Agents",
+  "name_for_model": "fin_ops",
+  "description_for_human": "Investment-banking, research, ops, and compliance agents for financial workflows.",
+  "description_for_model": "Use these tools to fetch comps, scan earnings calls, reconcile ledgers, audit statements, screen entities, draft IC memos, monitor risk, summarize portfolios, and check compliance. Each tool wraps a backend agent that validates inputs with Pydantic, enforces role-based authorization, and writes an audit record.",
+  "auth": {
+    "type": "oauth"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://REPLACE-ME/openapi.json"
+  },
+  "logo_url": "https://REPLACE-ME/logo.png",
+  "contact_email": "fin-ops@example.com",
+  "legal_info_url": "https://REPLACE-ME/legal",
+  "tools": [
+    { "agent": "pitch_agent", "summary": "Pull comps and refresh a pitch deck." },
+    { "agent": "earnings_reviewer", "summary": "Scan earnings transcripts for guidance changes." },
+    { "agent": "gl_reconciler", "summary": "Reconcile a custodian file against the GL." },
+    { "agent": "statement_auditor", "summary": "Audit a PE/HF statement for math and consistency errors." },
+    { "agent": "comps_analyst", "summary": "Compute peer-set multiples and summary statistics." },
+    { "agent": "kyc_screener", "summary": "Screen an entity against sanctions, PEP, and adverse-media." },
+    { "agent": "deal_memo_drafter", "summary": "Draft an investment committee memo from a deal package." },
+    { "agent": "risk_monitor", "summary": "Check portfolio exposures against limit policy." },
+    { "agent": "portfolio_summarizer", "summary": "Produce a period-end performance summary." },
+    { "agent": "compliance_checker", "summary": "Validate a workflow against a regulatory policy bundle." }
+  ]
+}
